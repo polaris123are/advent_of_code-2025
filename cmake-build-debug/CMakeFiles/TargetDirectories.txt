@@ -1,0 +1,3 @@
+/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/CMakeFiles/Advent_of_code_2025.dir
+/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/CMakeFiles/rebuild_cache.dir
