@@ -117,24 +117,61 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named Advent_of_code_2025
+# Target rules for targets named run1
 
 # Build rule for target.
-Advent_of_code_2025: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Advent_of_code_2025
-.PHONY : Advent_of_code_2025
+run1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 run1
+.PHONY : run1
 
 # fast build rule for target.
-Advent_of_code_2025/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Advent_of_code_2025.dir/build.make CMakeFiles/Advent_of_code_2025.dir/build
-.PHONY : Advent_of_code_2025/fast
+run1/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run1.dir/build.make CMakeFiles/run1.dir/build
+.PHONY : run1/fast
+
+#=============================================================================
+# Target rules for targets named run2
+
+# Build rule for target.
+run2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 run2
+.PHONY : run2
+
+# fast build rule for target.
+run2/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run2.dir/build.make CMakeFiles/run2.dir/build
+.PHONY : run2/fast
+
+day_2.o: day_2.c.o
+.PHONY : day_2.o
+
+# target to build an object file
+day_2.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run2.dir/build.make CMakeFiles/run2.dir/day_2.c.o
+.PHONY : day_2.c.o
+
+day_2.i: day_2.c.i
+.PHONY : day_2.i
+
+# target to preprocess a source file
+day_2.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run2.dir/build.make CMakeFiles/run2.dir/day_2.c.i
+.PHONY : day_2.c.i
+
+day_2.s: day_2.c.s
+.PHONY : day_2.s
+
+# target to generate assembly for a file
+day_2.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run2.dir/build.make CMakeFiles/run2.dir/day_2.c.s
+.PHONY : day_2.c.s
 
 main.o: main.c.o
 .PHONY : main.o
 
 # target to build an object file
 main.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Advent_of_code_2025.dir/build.make CMakeFiles/Advent_of_code_2025.dir/main.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run1.dir/build.make CMakeFiles/run1.dir/main.c.o
 .PHONY : main.c.o
 
 main.i: main.c.i
@@ -142,7 +179,7 @@ main.i: main.c.i
 
 # target to preprocess a source file
 main.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Advent_of_code_2025.dir/build.make CMakeFiles/Advent_of_code_2025.dir/main.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run1.dir/build.make CMakeFiles/run1.dir/main.c.i
 .PHONY : main.c.i
 
 main.s: main.c.s
@@ -150,7 +187,7 @@ main.s: main.c.s
 
 # target to generate assembly for a file
 main.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Advent_of_code_2025.dir/build.make CMakeFiles/Advent_of_code_2025.dir/main.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run1.dir/build.make CMakeFiles/run1.dir/main.c.s
 .PHONY : main.c.s
 
 # Help Target
@@ -161,7 +198,11 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... Advent_of_code_2025"
+	@echo "... run1"
+	@echo "... run2"
+	@echo "... day_2.o"
+	@echo "... day_2.i"
+	@echo "... day_2.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

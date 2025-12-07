@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/day_2.c" "CMakeFiles/Advent_of_code_2025.dir/day_2.c.o" "gcc" "CMakeFiles/Advent_of_code_2025.dir/day_2.c.o.d"
   "/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/main.c" "CMakeFiles/Advent_of_code_2025.dir/main.c.o" "gcc" "CMakeFiles/Advent_of_code_2025.dir/main.c.o.d"
   )
 

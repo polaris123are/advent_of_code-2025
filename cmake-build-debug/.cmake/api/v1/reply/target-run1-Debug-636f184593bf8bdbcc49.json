@@ -2,7 +2,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "Advent_of_code_2025"
+			"path" : "run1"
 		}
 	],
 	"backtrace" : 1,
@@ -53,7 +53,7 @@
 			]
 		}
 	],
-	"id" : "Advent_of_code_2025::@6890427a1f51a3e7e1df",
+	"id" : "run1::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -69,8 +69,8 @@
 		],
 		"language" : "C"
 	},
-	"name" : "Advent_of_code_2025",
-	"nameOnDisk" : "Advent_of_code_2025",
+	"name" : "run1",
+	"nameOnDisk" : "run1",
 	"paths" : 
 	{
 		"build" : ".",

@@ -17,8 +17,8 @@
 					<DistClean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
 				</MakeCommands>
 			</Target>
-			<Target title="Advent_of_code_2025">
-				<Option output="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Advent_of_code_2025" prefix_auto="0" extension_auto="0"/>
+			<Target title="run1">
+				<Option output="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/run1" prefix_auto="0" extension_auto="0"/>
 				<Option working_dir="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug"/>
 				<Option object_output="./"/>
 				<Option type="1"/>
@@ -30,14 +30,14 @@
 					<Add directory="/usr/include"/>
 				</Compiler>
 				<MakeCommands>
-					<Build command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 Advent_of_code_2025"/>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 run1"/>
 					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
 					<Clean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
 					<DistClean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
 				</MakeCommands>
 			</Target>
-			<Target title="Advent_of_code_2025/fast">
-				<Option output="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Advent_of_code_2025" prefix_auto="0" extension_auto="0"/>
+			<Target title="run1/fast">
+				<Option output="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/run1" prefix_auto="0" extension_auto="0"/>
 				<Option working_dir="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug"/>
 				<Option object_output="./"/>
 				<Option type="1"/>
@@ -49,7 +49,45 @@
 					<Add directory="/usr/include"/>
 				</Compiler>
 				<MakeCommands>
-					<Build command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 Advent_of_code_2025/fast"/>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 run1/fast"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="run2">
+				<Option output="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/run2" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 run2"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="run2/fast">
+				<Option output="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/run2" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 run2/fast"/>
 					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
 					<Clean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
 					<DistClean command="/usr/bin/gmake -j16 -f &quot;/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
@@ -76,8 +114,11 @@
 				</MakeCommands>
 			</Target>
 		</Build>
+		<Unit filename="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/day_2.c">
+			<Option target="run2"/>
+		</Unit>
 		<Unit filename="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/main.c">
-			<Option target="Advent_of_code_2025"/>
+			<Option target="run1"/>
 		</Unit>
 		<Unit filename="/mnt/c/Users/Dell/CLionProjects/Advent_of_code_2025/CMakeLists.txt">
 			<Option virtualFolder="CMake Files\"/>

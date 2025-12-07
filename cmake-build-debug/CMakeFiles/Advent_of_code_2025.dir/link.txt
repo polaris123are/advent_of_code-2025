@@ -1,1 +1,1 @@
-/usr/bin/cc -g CMakeFiles/Advent_of_code_2025.dir/main.c.o -o Advent_of_code_2025 
+/usr/bin/cc -g CMakeFiles/Advent_of_code_2025.dir/main.c.o CMakeFiles/Advent_of_code_2025.dir/day_2.c.o -o Advent_of_code_2025 

@@ -15,7 +15,8 @@
 					"source" : ".",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -30,7 +31,8 @@
 					"name" : "Advent_of_code_2025",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -38,9 +40,16 @@
 			[
 				{
 					"directoryIndex" : 0,
-					"id" : "Advent_of_code_2025::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Advent_of_code_2025-Debug-0d7717094675a4433839.json",
-					"name" : "Advent_of_code_2025",
+					"id" : "run1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run1-Debug-636f184593bf8bdbcc49.json",
+					"name" : "run1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "run2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run2-Debug-06246b414d1ad865405a.json",
+					"name" : "run2",
 					"projectIndex" : 0
 				}
 			]
